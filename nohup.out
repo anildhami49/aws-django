@@ -1,0 +1,38 @@
+Watching for file changes with StatReloader
+System check identified some issues:
+
+WARNINGS:
+todos.Todo: (models.W042) Auto-created primary key used when not defining a primary key type, by default 'django.db.models.AutoField'.
+	HINT: Configure the DEFAULT_AUTO_FIELD setting or the TodosConfig.default_auto_field attribute to point to a subclass of AutoField, e.g. 'django.db.models.BigAutoField'.
+
+System check identified 1 issue (0 silenced).
+[25/Aug/2025 11:59:56] "GET /todos/ HTTP/1.1" 200 4103
+[25/Aug/2025 12:00:25] "GET /todos/ HTTP/1.1" 200 4103
+[25/Aug/2025 12:00:25] "GET /static/css/style.css HTTP/1.1" 304 0
+[25/Aug/2025 12:00:27] "GET /todos/22/delete HTTP/1.1" 302 0
+[25/Aug/2025 12:00:28] "GET /todos/ HTTP/1.1" 200 3515
+[25/Aug/2025 12:00:29] "GET /todos/ HTTP/1.1" 200 3515
+[25/Aug/2025 12:00:35] "POST /todos/3/update HTTP/1.1" 302 0
+[25/Aug/2025 12:00:35] "GET /todos/ HTTP/1.1" 200 3552
+[25/Aug/2025 12:00:37] "POST /todos/2/update HTTP/1.1" 302 0
+[25/Aug/2025 12:00:38] "GET /todos/ HTTP/1.1" 200 3589
+[25/Aug/2025 12:00:42] "GET /todos/ HTTP/1.1" 200 3589
+[25/Aug/2025 12:00:49] "POST /todos/add/ HTTP/1.1" 302 0
+[25/Aug/2025 12:00:50] "GET /todos/ HTTP/1.1" 200 4187
+[25/Aug/2025 12:00:54] "POST /todos/add/ HTTP/1.1" 302 0
+[25/Aug/2025 12:00:55] "GET /todos/ HTTP/1.1" 200 4782
+[25/Aug/2025 12:00:56] "GET /todos/3/delete HTTP/1.1" 302 0
+[25/Aug/2025 12:00:56] "GET /todos/ HTTP/1.1" 200 4150
+[25/Aug/2025 12:00:57] "GET /todos/2/delete HTTP/1.1" 302 0
+[25/Aug/2025 12:00:58] "GET /todos/ HTTP/1.1" 200 3521
+[25/Aug/2025 12:01:01] "GET /todos/ HTTP/1.1" 200 3521
+[25/Aug/2025 12:31:43] "GET /todos/ HTTP/1.1" 200 3521
+[25/Aug/2025 12:31:44] "GET /static/css/style.css HTTP/1.1" 304 0
+[25/Aug/2025 12:37:42] code 400, message Bad request version ('\x97¦Öñê{¿©·\x96')
+[25/Aug/2025 12:37:42] You're accessing the development server over HTTPS, but it only supports HTTP.
+[25/Aug/2025 12:53:57] "GET / HTTP/1.1" 302 0
+[25/Aug/2025 12:53:58] "GET /todos/ HTTP/1.1" 200 3521
+[25/Aug/2025 12:53:58] "GET /static/css/style.css HTTP/1.1" 304 0
+[25/Aug/2025 13:15:33] "GET / HTTP/1.1" 302 0
+[25/Aug/2025 13:15:34] "GET /todos HTTP/1.1" 301 0
+[25/Aug/2025 13:15:35] "GET /todos/ HTTP/1.1" 200 3521
